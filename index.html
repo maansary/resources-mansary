@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل ومؤشرات مستودعات رسائل الماجستير والدكتوراه العالمية والعربية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #F8FAFC;
+            color: #1E293B;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 360px;
+            }
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F1F5F9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0284C7;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col justify-between">
+
+    <header class="sticky top-0 z-50 bg-slate-900 text-white shadow-lg border-b border-cyan-500/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3 space-x-reverse">
+                <span class="text-3xl">🎓</span>
+                <div>
+                    <h1 class="text-lg md:text-xl font-bold text-cyan-400">المرصد الأكاديمي للرسائل العلمية</h1>
+                    <p class="text-xs text-slate-400">دليل ومؤشرات الأطروحات المفتوحة (OATD والبدائل العالمية)</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-6 space-x-reverse text-sm font-medium">
+                <a href="#kpis" class="hover:text-cyan-400 transition-colors">المؤشرات</a>
+                <a href="#visualizations" class="hover:text-cyan-400 transition-colors">التحليل البياني</a>
+                <a href="#directory" class="hover:text-cyan-400 transition-colors">دليل المستودعات</a>
+                <a href="#search-skills" class="hover:text-cyan-400 transition-colors">طرق البحث المتقدم</a>
+                <a href="#matrix" class="hover:text-cyan-400 transition-colors">مصفوفة المقارنة</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12 flex-grow">
+
+        <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-sky-950 text-white rounded-3xl p-6 md:p-10 shadow-xl border border-slate-700 relative overflow-hidden">
+            <div class="max-w-3xl space-y-4 relative z-10">
+                <div class="inline-flex items-center px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-400/30 text-xs font-semibold">
+                    <span>✨ دليل الباحث الأكاديمي الشامل</span>
+                </div>
+                <h2 class="text-2xl md:text-4xl font-extrabold text-white leading-relaxed">
+                    كيف تصل إلى أكثر من <span class="text-cyan-400 underline decoration-cyan-500 underline-offset-8">5 مليون أطروحة ماجستير ودكتوراه</span> حول العالم؟
+                </h2>
+                <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+                    تُعتبر أطروحات الماجستير والدكتوراه من أهم المصادر المباشرة للأبحاث الأصيلة والبيانات الأولية. وعلى الرغم من شهرة موقع <a href="https://oatd.org/" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold">OATD</a> كأحد أبرز المحركات العالمية للوصول الحر، إلا أن هناك شبكة واسعة من المستودعات الرقمية الوطنية والإقليمية التي توفر ملايين الأبحاث بنصوصها الكاملة مجاناً. يهدف هذا الإنفوغرافيك التفاعلي إلى تمكين الباحثين والطلاب العرب من استكشاف هذه المستودعات وفهم آليات الوصول السريع إليها.
+                </p>
+            </div>
+        </section>
+
+        <section id="kpis" class="space-y-4">
+            <div class="border-r-4 border-cyan-500 pr-4">
+                <h3 class="text-xl font-bold text-slate-800">الأرقام والمؤشرات الرئيسية للمستودعات الرقمية</h3>
+                <p class="text-sm text-slate-600">إحصائيات توضح حجوم التغطية المتاحة للباحثين عبر المنصات المفتوحة الرئيسية.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-100 flex flex-col justify-between hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-cyan-600 bg-cyan-50 px-3 py-1 rounded-full">تغطية شاملة</span>
+                        <span class="text-2xl">🌐</span>
+                    </div>
+                    <div class="mt-4">
+                        <span class="text-3xl font-extrabold text-slate-900">+1.4M</span>
+                        <h4 class="text-sm font-semibold text-slate-700 mt-1">EBSCO Open Dissertations</h4>
+                        <p class="text-xs text-slate-500 mt-2 leading-relaxed">أكبر سِجل مجاني متكامل يغطي أطروحات تاريخية وحديثة من مختلف دول العالم.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-100 flex flex-col justify-between hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-sky-600 bg-sky-50 px-3 py-1 rounded-full">المملكة المتحدة</span>
+                        <span class="text-2xl">🏛️</span>
+                    </div>
+                    <div class="mt-4">
+                        <span class="text-3xl font-extrabold text-slate-900">+500K</span>
+                        <h4 class="text-sm font-semibold text-slate-700 mt-1">EThOS (المكتبة البريطانية)</h4>
+                        <p class="text-xs text-slate-500 mt-2 leading-relaxed">أطروحات دكتوراه من الجامعات البريطانية متاحة للتحميل المباشر بالنص الكامل.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-100 flex flex-col justify-between hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-teal-600 bg-teal-50 px-3 py-1 rounded-full">الاتحاد الأوروبي</span>
+                        <span class="text-2xl">🇪🇺</span>
+                    </div>
+                    <div class="mt-4">
+                        <span class="text-3xl font-extrabold text-slate-900">+1.0M</span>
+                        <h4 class="text-sm font-semibold text-slate-700 mt-1">DART-Europe Portal</h4>
+                        <p class="text-xs text-slate-500 mt-2 leading-relaxed">بوابة موحدة تجمع رسائل جامعية من أكثر من 600 جامعة في 28 دولة أوروبية.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-100 flex flex-col justify-between hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-rose-600 bg-rose-50 px-3 py-1 rounded-full">آسيا / الهند</span>
+                        <span class="text-2xl">📚</span>
+                    </div>
+                    <div class="mt-4">
+                        <span class="text-3xl font-extrabold text-slate-900">+400K</span>
+                        <h4 class="text-sm font-semibold text-slate-700 mt-1">Shodhganga (الهند)</h4>
+                        <p class="text-xs text-slate-500 mt-2 leading-relaxed">مستودع ضخم مكتوب باللغة الإنجليزية يغطي العلوم والتكنولوجيا والعلوم الإنسانية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="visualizations" class="space-y-6">
+            <div class="border-r-4 border-sky-600 pr-4">
+                <h3 class="text-xl font-bold text-slate-800">التحليل الإحصائي للمستودعات والتغطية الجغرافية</h3>
+                <p class="text-sm text-slate-600">عرض مقارن لحجم الأطروحات المتاحة في المنصات العالمية وتوزيع النماذج الأكاديمية.</p>
+            </div>
+
+            <div class="bg-slate-100 rounded-2xl p-4 md:p-6 text-sm text-slate-700 leading-relaxed border border-slate-200">
+                توضح البيانات التالية الفروق الحجمية بين المستودعات العالمية الكبرى المفتوحة. بينما تهيمن شبكات مثل EBSCO Open و DART-Europe على النصيب الأكبر من حيث إجمالي الأبحاث المرفوعة، تُشكل المستودعات الوطنية الإقليمية (مثل Shodhganga في الهند و EThOS في بريطانيا) مصادر ذات كثافة عالية في التخصصات العلمية والدقيقة، مما يجعل الاعتماد المزدوج على المحركات العامة والمستودعات الوطنية الاستراتيجية المثالية للباحث.
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-white rounded-2xl shadow-md p-6 border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-bold text-slate-800 text-base">مقارنة حجم الأطروحات المتاحة (بالآلاف)</h4>
+                            <span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded">رسم بياني شريطي</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-4">تقدير لأعداد الرسائل والأطروحات المتاحة للتحميل المباشر أو الفهرسة المفتوحة.</p>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="volumeChart"></canvas>
+                    </div>
+                    <div class="mt-4 text-xs text-slate-500 border-t pt-3 border-slate-100">
+                        <strong>💡 التنسيق البياني:</strong> توضح البيانات التفوق العددي للمجمعات المفتوحة (Aggregators) مقارنة بالمستودعات الوطنية الفردية.
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-md p-6 border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-bold text-slate-800 text-base">توزيع مصادر الرسائل العلمية حسب نوع التغطية</h4>
+                            <span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded">رسم دائري مجوف</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-4">نسبة انتشار الرسائل الأكاديمية بين المحركات المفتوحة، والمستودعات الجامعية، والقواعد التجارية.</p>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="accessDistributionChart"></canvas>
+                    </div>
+                    <div class="mt-4 text-xs text-slate-500 border-t pt-3 border-slate-100">
+                        <strong>💡 التكشيف الرقمي:</strong> تشكل المستودعات المفتوحة بالكامل بالكامل أكثر من 60% من الخيارات المتاحة مجاناً للباحث العربي.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="directory" class="space-y-6">
+            <div class="border-r-4 border-teal-600 pr-4">
+                <h3 class="text-xl font-bold text-slate-800">الدليل الشامل لأهم مواقع وتجمعات أطروحات الماجستير والدكتوراه</h3>
+                <p class="text-sm text-slate-600">تصنيف موضوعي لأبرز المستودعات مع روابط مباشرة وإمكانية الاطلاع على التغطية الجغرافية.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 md:p-6 text-sm text-slate-700 leading-relaxed border border-slate-200">
+                تتوزع مستودعات الأطروحات العلمية إلى ثلاثة أصناف رئيسية: <strong>مستودعات عالمية مفتوحة (Global Open Access)</strong> تتيح النص الكامل مباشرة، <strong>مستودعات إقليمية ووطنية</strong> تتبع مكاتب أو وزارات تعليم دول معينة، و<strong>مستودعات مؤسسية تابعة للجامعات العربية</strong>. اضغط على أي منصة للانتقال إليها مباشرة.
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-t-4 border-cyan-500 hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <h4 class="font-bold text-slate-900 text-lg">
+                                <a href="https://pqdtopen.proquest.com/" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-600 transition-colors flex items-center gap-1">
+                                    PQDT Open (ProQuest) 🔗
+                                </a>
+                            </h4>
+                            <span class="px-2 py-1 text-xs font-semibold bg-cyan-100 text-cyan-800 rounded">وصول حر مجاني</span>
+                        </div>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">الفرع المفتوح من شبكة ProQuest العالمية، يتيح الأطروحات التي اختار مؤلفوها نشرها مجاناً بالنص الكامل PDF.</p>
+                        <ul class="text-xs text-slate-700 space-y-2 border-t pt-3 border-slate-100">
+                            <li><strong class="text-slate-900">اللغة:</strong> الإنجليزية بشكل رئيسي</li>
+                            <li><strong class="text-slate-900">التخصص:</strong> كافة العلوم والهندسة والآداب</li>
+                            <li><strong class="text-slate-900">النص الكامل:</strong> متوفر مجاناً مباشرة</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-3 border-t border-slate-100 flex justify-between items-center">
+                        <span class="text-xs font-semibold text-cyan-600">🎯 البديل الأفضل لـ ProQuest المحجوبة</span>
+                        <a href="https://pqdtopen.proquest.com/" target="_blank" rel="noopener noreferrer" class="text-xs bg-cyan-50 text-cyan-700 px-3 py-1 rounded-full font-bold hover:bg-cyan-100 transition-colors">زيارة الموقع ↗</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-t-4 border-sky-600 hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <h4 class="font-bold text-slate-900 text-lg">
+                                <a href="https://ethos.bl.uk/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-600 transition-colors flex items-center gap-1">
+                                    EThOS British Library 🔗
+                                </a>
+                            </h4>
+                            <span class="px-2 py-1 text-xs font-semibold bg-sky-100 text-sky-800 rounded">المملكة المتحدة</span>
+                        </div>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">البوابة الوطنية البريطانية للأطروحات الأكاديمية تحت إشراف المكتبة البريطانية، تضم أكثر من نصف مليون أطروحة.</p>
+                        <ul class="text-xs text-slate-700 space-y-2 border-t pt-3 border-slate-100">
+                            <li><strong class="text-slate-900">اللغة:</strong> الإنجليزية</li>
+                            <li><strong class="text-slate-900">التحديث:</strong> يومي من كافة الجامعات البريطانية</li>
+                            <li><strong class="text-slate-900">الشرط:</strong> يتطلب تسجيل حساب مجاني للتحميل</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-3 border-t border-slate-100 flex justify-between items-center">
+                        <span class="text-xs font-semibold text-sky-600">🎯 الممتاز لأبحاث الدكتوراه البريطانية</span>
+                        <a href="https://ethos.bl.uk/" target="_blank" rel="noopener noreferrer" class="text-xs bg-sky-50 text-sky-700 px-3 py-1 rounded-full font-bold hover:bg-sky-100 transition-colors">زيارة الموقع ↗</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-t-4 border-teal-500 hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <h4 class="font-bold text-slate-900 text-lg">
+                                <a href="https://www.dart-europe.org/" target="_blank" rel="noopener noreferrer" class="hover:text-teal-600 transition-colors flex items-center gap-1">
+                                    DART-Europe Portal 🔗
+                                </a>
+                            </h4>
+                            <span class="px-2 py-1 text-xs font-semibold bg-teal-100 text-teal-800 rounded">شامل لأوروبا</span>
+                        </div>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">شراكة بين مئات الجامعات والمكتبات الوطنية في أوروبا لتوفير بوابة موحدة للأطروحات الإلكترونية المفتوحة المصدر.</p>
+                        <ul class="text-xs text-slate-700 space-y-2 border-t pt-3 border-slate-100">
+                            <li><strong class="text-slate-900">اللغة:</strong> لغات متعددة (إنجليزية، فرنسية، ألمانية...)</li>
+                            <li><strong class="text-slate-900">النطاق:</strong> 28 دولة أوروبية</li>
+                            <li><strong class="text-slate-900">الوصول:</strong> روابط مباشرة للمستودعات الأم</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-3 border-t border-slate-100 flex justify-between items-center">
+                        <span class="text-xs font-semibold text-teal-600">🎯 الأضخم أوروبياً للأبحاث المتنوعة</span>
+                        <a href="https://www.dart-europe.org/" target="_blank" rel="noopener noreferrer" class="text-xs bg-teal-50 text-teal-700 px-3 py-1 rounded-full font-bold hover:bg-teal-100 transition-colors">زيارة الموقع ↗</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-t-4 border-indigo-500 hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <h4 class="font-bold text-slate-900 text-lg">
+                                <a href="http://search.ndltd.org/" target="_blank" rel="noopener noreferrer" class="hover:text-indigo-600 transition-colors flex items-center gap-1">
+                                    NDLTD Global Search 🔗
+                                </a>
+                            </h4>
+                            <span class="px-2 py-1 text-xs font-semibold bg-indigo-100 text-indigo-800 rounded">شبكة دولية</span>
+                        </div>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">الشبكة الرقمية الدولية للأطروحات، توفر محرك بحث شمولياً (Global ETD Search) للبحث في ملايين الرسائل العلمية.</p>
+                        <ul class="text-xs text-slate-700 space-y-2 border-t pt-3 border-slate-100">
+                            <li><strong class="text-slate-900">اللغة:</strong> متعدد اللغات حول العالم</li>
+                            <li><strong class="text-slate-900">الميزة:</strong> يربط بين الجامعات والأطروحات مباشرة</li>
+                            <li><strong class="text-slate-900">النوع:</strong> محرك بحث وتجميع بيانات</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-3 border-t border-slate-100 flex justify-between items-center">
+                        <span class="text-xs font-semibold text-indigo-600">🎯 تغطية قارية شاملة ومباشرة</span>
+                        <a href="http://search.ndltd.org/" target="_blank" rel="noopener noreferrer" class="text-xs bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full font-bold hover:bg-indigo-100 transition-colors">زيارة الموقع ↗</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-t-4 border-rose-500 hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <h4 class="font-bold text-slate-900 text-lg">
+                                <a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener noreferrer" class="hover:text-rose-600 transition-colors flex items-center gap-1">
+                                    Shodhganga (الهند) 🔗
+                                </a>
+                            </h4>
+                            <span class="px-2 py-1 text-xs font-semibold bg-rose-100 text-rose-800 rounded">وطني إقليمي</span>
+                        </div>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">المستودع الرقمي الوطني للأطروحات الهندية. يحتوي على أبحاث غزيرة في التكنولوجيا والعلوم الطبيعية والإنسانيات.</p>
+                        <ul class="text-xs text-slate-700 space-y-2 border-t pt-3 border-slate-100">
+                            <li><strong class="text-slate-900">اللغة:</strong> الإنجليزية</li>
+                            <li><strong class="text-slate-900">الحجم:</strong> +400,000 أطروحة دكتوراه</li>
+                            <li><strong class="text-slate-900">التحميل:</strong> مجاني فوري بحسب الفصول أو كاملاً</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-3 border-t border-slate-100 flex justify-between items-center">
+                        <span class="text-xs font-semibold text-rose-600">🎯 كنز للأبحاث التطبيقية والهندسية</span>
+                        <a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener noreferrer" class="text-xs bg-rose-50 text-rose-700 px-3 py-1 rounded-full font-bold hover:bg-rose-100 transition-colors">زيارة الموقع ↗</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-t-4 border-amber-500 hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <h4 class="font-bold text-slate-900 text-lg">
+                                <a href="https://repository.ksu.edu.sa/" target="_blank" rel="noopener noreferrer" class="hover:text-amber-600 transition-colors flex items-center gap-1">
+                                    المستودعات العربية 🔗
+                                </a>
+                            </h4>
+                            <span class="px-2 py-1 text-xs font-semibold bg-amber-100 text-amber-800 rounded">إقليمي عربي</span>
+                        </div>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">مستودعات الجامعات العربية (مثل جامعة الملك سعود، أم القرى، النجاح، القاهرة) ودليل "دار المنظومة" للرسائل الجامعية.</p>
+                        <ul class="text-xs text-slate-700 space-y-2 border-t pt-3 border-slate-100">
+                            <li><strong class="text-slate-900">اللغة:</strong> العربية والإنجليزية</li>
+                            <li><strong class="text-slate-900">التخصص:</strong> الدراسات الإسلامية، العربية، العلوم الاجتماعية</li>
+                            <li><strong class="text-slate-900">الوصول:</strong> مجاني جزئي / عبر اشتراك مؤسسي</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-3 border-t border-slate-100 flex justify-between items-center">
+                        <span class="text-xs font-semibold text-amber-600">🎯 الأهم للأبحاث باللغة العربية والشرعية</span>
+                        <a href="https://repository.ksu.edu.sa/" target="_blank" rel="noopener noreferrer" class="text-xs bg-amber-50 text-amber-700 px-3 py-1 rounded-full font-bold hover:bg-amber-100 transition-colors">زيارة المستودع ↗</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="search-skills" class="space-y-6">
+            <div class="border-r-4 border-indigo-600 pr-4">
+                <h3 class="text-xl font-bold text-slate-800">بروتوكول البحث المتقدم للوصول إلى النصوص الكاملة المغلقة</h3>
+                <p class="text-sm text-slate-600">خطوات عملية واستراتيجيات ذكية لاستخراج الرسائل الأكاديمية حتى في حال عدم توفرها بالمستودعات المفتوحة.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 md:p-6 text-sm text-slate-700 leading-relaxed border border-slate-200">
+                في بعض الأحيان، لا تظهر الرسائل العلمية مباشرة في نتائج المحركات العامة بسبب قيود النشر أو الفهرسة. يمكن للباحث اتباع هذا التسلسل المنهجي ذي الخطوات الأربع للتنقيب عن الأطروحة المطلوبة وتجاوز حوائط الدفع التجارية.
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 relative flex flex-col justify-between">
+                    <div>
+                        <div class="w-8 h-8 rounded-full bg-slate-900 text-white flex items-center justify-center font-bold text-sm mb-3">1</div>
+                        <h4 class="font-bold text-slate-800 text-sm mb-2">
+                            <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-600">
+                                Google Scholar 🔗
+                            </a>
+                        </h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">استخدم أوامر البحث الخاصة لتحديد نوع الملف والمستودع الأكاديمي.</p>
+                        <div class="mt-3 bg-slate-50 p-2 rounded text-[11px] font-mono text-slate-700 dir-ltr text-left border">
+                            "Topic" filetype:pdf "master thesis"
+                        </div>
+                    </div>
+                    <div class="mt-4 text-xs font-semibold text-cyan-600">مرحلة البحث المباشر</div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 relative flex flex-col justify-between">
+                    <div>
+                        <div class="w-8 h-8 rounded-full bg-cyan-600 text-white flex items-center justify-center font-bold text-sm mb-3">2</div>
+                        <h4 class="font-bold text-slate-800 text-sm mb-2">الفلترة بالامتداد الأكاديمي</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">حصر البحث داخل نطاقات الجامعات الرسمية المفتوحة مباشرة.</p>
+                        <div class="mt-3 bg-slate-50 p-2 rounded text-[11px] font-mono text-slate-700 dir-ltr text-left border">
+                            "Topic" site:.edu "doctoral dissertation"
+                        </div>
+                    </div>
+                    <div class="mt-4 text-xs font-semibold text-cyan-600">مرحلة الفلترة الأكاديمية</div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 relative flex flex-col justify-between">
+                    <div>
+                        <div class="w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center font-bold text-sm mb-3">3</div>
+                        <h4 class="font-bold text-slate-800 text-sm mb-2">
+                            <a href="https://www.researchgate.net/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-600">
+                                ResearchGate 🔗
+                            </a>
+                        </h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">ابحث في مواقع مثل ResearchGate أو Academia.edu أو OSF حيث ينشر الباحثون رسائلهم.</p>
+                    </div>
+                    <div class="mt-4 text-xs font-semibold text-sky-600">مرحلة البحث التشاركي</div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 relative flex flex-col justify-between">
+                    <div>
+                        <div class="w-8 h-8 rounded-full bg-teal-600 text-white flex items-center justify-center font-bold text-sm mb-3">4</div>
+                        <h4 class="font-bold text-slate-800 text-sm mb-2">الطلب المباشر من الباحث</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">أرسل رسالة مهذبة ومباشرة للباحث عبر ResearchGate لطلب نسخة شخصية من الأطروحة (Full-text Request).</p>
+                    </div>
+                    <div class="mt-4 text-xs font-semibold text-teal-600">مرحلة التواصل المباشر</div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="matrix" class="space-y-6">
+            <div class="border-r-4 border-rose-500 pr-4">
+                <h3 class="text-xl font-bold text-slate-800">مصفوفة المقارنة الشاملة للمستودعات الأكاديمية</h3>
+                <p class="text-sm text-slate-600">جدول تقييمي مفصل لمساعدة الباحث على اختيار المنصة المناسبة لموضوع بحثه مع روابط مباشرة.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 md:p-6 text-sm text-slate-700 leading-relaxed border border-slate-200">
+                يقدم الجدول أدناه مقارنة معيارية شاملة تشمل نطاق التغطية، إمكانية التحميل المجاني، اللغات المدعومة، ونقاط القوة التنافسية لكل موقع. يساعد هذا الملخص التنفيذي الباحث على اختصار الوقت والتوجه مباشرة للمستودع الأنسب لنطاقه الجغرافي والموضوعي.
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-right text-xs md:text-sm">
+                        <thead class="bg-slate-900 text-white text-xs uppercase font-semibold">
+                            <tr>
+                                <th class="p-4 border-b border-slate-800">اسم الموقع / المنصة</th>
+                                <th class="p-4 border-b border-slate-800">نطاق التغطية</th>
+                                <th class="p-4 border-b border-slate-800">الوصول للنص الكامل</th>
+                                <th class="p-4 border-b border-slate-800">اللغات الرئيسية</th>
+                                <th class="p-4 border-b border-slate-800">أبرز الميزات التنافسية</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-slate-700">
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="p-4 font-bold text-slate-900">
+                                    <a href="https://oatd.org/" target="_blank" rel="noopener noreferrer" class="text-cyan-700 hover:underline flex items-center gap-1">
+                                        OATD ↗
+                                    </a>
+                                </td>
+                                <td class="p-4">عالمي مفتوح</td>
+                                <td class="p-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded font-semibold text-xs">مجاني بالكامل</span></td>
+                                <td class="p-4">متعدد (غالبيته إنجليزي)</td>
+                                <td class="p-4">محرك البحث الأسهل بواجهة بسيطة وترشيح دقيق</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="p-4 font-bold text-slate-900">
+                                    <a href="https://pqdtopen.proquest.com/" target="_blank" rel="noopener noreferrer" class="text-cyan-700 hover:underline flex items-center gap-1">
+                                        PQDT Open ↗
+                                    </a>
+                                </td>
+                                <td class="p-4">عالمي / أمريكا الشمالية</td>
+                                <td class="p-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded font-semibold text-xs">مجاني بالكامل</span></td>
+                                <td class="p-4">الإنجليزية</td>
+                                <td class="p-4">أعلى جودة تنسيقية وفهرسة معتمدة لجامعات أمريكا</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="p-4 font-bold text-slate-900">
+                                    <a href="https://ethos.bl.uk/" target="_blank" rel="noopener noreferrer" class="text-sky-700 hover:underline flex items-center gap-1">
+                                        EThOS ↗
+                                    </a>
+                                </td>
+                                <td class="p-4">المملكة المتحدة</td>
+                                <td class="p-4"><span class="px-2 py-1 bg-sky-100 text-sky-800 rounded font-semibold text-xs">مجاني بعد التسجيل</span></td>
+                                <td class="p-4">الإنجليزية</td>
+                                <td class="p-4">شمولية كاملة لمؤسسات التعليم العالي البريطاني</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="p-4 font-bold text-slate-900">
+                                    <a href="https://www.dart-europe.org/" target="_blank" rel="noopener noreferrer" class="text-teal-700 hover:underline flex items-center gap-1">
+                                        DART-Europe ↗
+                                    </a>
+                                </td>
+                                <td class="p-4">أوروبا (28 دولة)</td>
+                                <td class="p-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded font-semibold text-xs">مجاني بالكامل</span></td>
+                                <td class="p-4">لغات أوروبية متعددة</td>
+                                <td class="p-4">التنوع اللغوي والوصول للأبحاث الأوروبية الأصيلة</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="p-4 font-bold text-slate-900">
+                                    <a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener noreferrer" class="text-rose-700 hover:underline flex items-center gap-1">
+                                        Shodhganga ↗
+                                    </a>
+                                </td>
+                                <td class="p-4">الهند / آسيا</td>
+                                <td class="p-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded font-semibold text-xs">مجاني بالكامل</span></td>
+                                <td class="p-4">الإنجليزية</td>
+                                <td class="p-4">مستودع ضخم للأبحاث التطبيقية والتقنية والصيدلانية</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="p-4 font-bold text-slate-900">
+                                    <a href="https://theses.hal.science/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 hover:underline flex items-center gap-1">
+                                        HAL - Thèses ↗
+                                    </a>
+                                </td>
+                                <td class="p-4">فرنسا / أوروبا</td>
+                                <td class="p-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded font-semibold text-xs">مجاني بالكامل</span></td>
+                                <td class="p-4">الفرنسية والإنجليزية</td>
+                                <td class="p-4">الأفضل للباحثين باللغة الفرنسية والدراسات الفرنكوفونية</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="p-4 font-bold text-slate-900">
+                                    <a href="https://www.mandumah.com/" target="_blank" rel="noopener noreferrer" class="text-amber-700 hover:underline flex items-center gap-1">
+                                        دار المنظومة / المنهل ↗
+                                    </a>
+                                </td>
+                                <td class="p-4">الوطن العربي</td>
+                                <td class="p-4"><span class="px-2 py-1 bg-amber-100 text-amber-800 rounded font-semibold text-xs">اشتراك / مستخلصات</span></td>
+                                <td class="p-4">العربية</td>
+                                <td class="p-4">القاعدة الأكبر للرسائل العلمية باللغة العربية والشرعية</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-slate-900 text-white rounded-3xl p-6 md:p-8 text-center space-y-4 border border-cyan-500/30">
+            <h3 class="text-xl md:text-2xl font-bold text-cyan-400">نصيحة ختامية للباحث العربي</h3>
+            <p class="text-slate-300 text-xs md:text-sm max-w-2xl mx-auto leading-relaxed">
+                لا تكتفِ بمحرك بحث واحد أثناء إعداد خطة البحث (Proposal) أو مراجعة الأدبيات (Literature Review). ابدأ بـ <strong>OATD</strong> و <strong>PQDT Open</strong> كمدخل عام، ثم انتقل للمستودعات الوطنية المحددة مثل <strong>EThOS</strong> أو <strong>Shodhganga</strong>، واستعن بأوامر البحث المتقدمة لـ <strong>Google Scholar</strong> لضمان الإحاطة الشاملة بالدراسات السابقة.
+            </p>
+            <div class="pt-2">
+                <span class="inline-block px-4 py-2 bg-cyan-500 text-slate-950 font-bold rounded-full text-xs">
+                    💡 احفظ هذا الدليل كمرجع دائم لخطواتك البحثية المقبلة
+                </span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-950 text-slate-400 text-xs py-6 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 text-center space-y-2">
+            <p>المرصد الأكاديمي الرقمي لرسائل الماجستير والدكتوراه © 2026</p>
+            <p class="text-slate-600">مصمم للأغراض الأكاديمية والتعليمية وفق معايير الوصول الحر والمعرفة المفتوحة (Open Access Framework)</p>
+            <p class="text-cyan-400 font-bold text-sm pt-2 tracking-wide">Inspired by: Mohamed Ansary</p>
+        </div>
+    </footer>
+
+    <script>
+        function wrapLabel(str, maxLen = 16) {
+            if (typeof str !== 'string') return str;
+            if (str.length <= maxLen) return str;
+            const words = str.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + ' ' + word).trim().length <= maxLen) {
+                    currentLine = (currentLine + ' ' + word).trim();
+                } else {
+                    if (currentLine) lines.push(currentLine);
+                    currentLine = word;
+                }
+            });
+            if (currentLine) lines.push(currentLine);
+            return lines;
+        }
+
+        const tooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        const rawVolumeLabels = [
+            'EBSCO Open Dissertations',
+            'DART-Europe Portal',
+            'British Library EThOS',
+            'Shodhganga India',
+            'PQDT Open ProQuest',
+            'HAL France Theses'
+        ];
+        
+        const formattedVolumeLabels = rawVolumeLabels.map(l => wrapLabel(l, 16));
+
+        const ctxVolume = document.getElementById('volumeChart').getContext('2d');
+        new Chart(ctxVolume, {
+            type: 'bar',
+            data: {
+                labels: formattedVolumeLabels,
+                datasets: [{
+                    label: 'عدد الأطروحات المتاحة (بالآلاف)',
+                    data: [1400, 1000, 500, 400, 300, 150],
+                    backgroundColor: [
+                        '#06B6D4',
+                        '#0284C7',
+                        '#0D9488',
+                        '#F43F5E',
+                        '#6366F1',
+                        '#F59E0B'
+                    ],
+                    borderRadius: 8,
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: tooltipConfig
+                },
+                scales: {
+                    x: {
+                        grid: {
+                            display: false
+                        },
+                        ticks: {
+                            font: {
+                                family: 'Tajawal',
+                                size: 11
+                            }
+                        }
+                    },
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            font: {
+                                family: 'Tajawal',
+                                size: 11
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        const rawAccessLabels = [
+            'مستودعات عالمية مفتوحة بالكامل',
+            'مستودعات وطنية إقليمية',
+            'مستودعات جامعية مؤسسية',
+            'قواعد بيانات تجارية باشتراك'
+        ];
+
+        const formattedAccessLabels = rawAccessLabels.map(l => wrapLabel(l, 16));
+
+        const ctxAccess = document.getElementById('accessDistributionChart').getContext('2d');
+        new Chart(ctxAccess, {
+            type: 'doughnut',
+            data: {
+                labels: formattedAccessLabels,
+                datasets: [{
+                    data: [45, 30, 15, 10],
+                    backgroundColor: [
+                        '#06B6D4',
+                        '#0284C7',
+                        '#10B981',
+                        '#F43F5E'
+                    ],
+                    hoverOffset: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            font: {
+                                family: 'Tajawal',
+                                size: 11
+                            },
+                            padding: 15
+                        }
+                    },
+                    tooltip: tooltipConfig
+                },
+                cutout: '65%'
+            }
+        });
+    </script>
+</body>
+</html>
